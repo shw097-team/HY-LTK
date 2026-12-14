@@ -1,24 +1,15 @@
 {
- "generated_at": "2026-12-14T06:35:02+00:00",
- "private_candidate": {
-  "records": 661,
-  "revisions": 708,
-  "stale": 10,
-  "digest_prefix": "97aae3a3eee0475c"
- },
- "tests": {
-  "suites": 26,
-  "negative_cases": 11
- },
+ "generated_at": "2026-12-14T09:59:14+00:00",
+ "snapshot_digest": "97aae3a3eee0475cb63a03772655dfd9d03af8612807b09f5f9053b9dfc681e4",
+ "suites": 27,
+ "negatives": 13,
  "canon": {
   "volumes": 80,
   "sections": 39,
   "assemblies": 9,
-  "questions_extracted": 40,
-  "term_occurrences": 55407,
-  "texts_published": false
+  "questions_extracted": 40
  },
- "rights": "aggregate counts only; no source text published",
- "release": "FAIL-CLOSED",
- "wave": 3
+ "commit_predecessor": "033dac114c60d9d3c7da8b5cac6022ceb9e3532d",
+ "scope": "private suite counts mirrored; public CI runs synthetic fixture only",
+ "release": "FAIL-CLOSED"
 }

@@ -1,11 +1,7 @@
 # Changelog
 
-## Wave 3 (2026-12-14)
-- Record canon structural counts: 80 fascicles, 39 sections, 9 assemblies,
-  40 extracted questions (texts private), 55,407 located term occurrences.
-- W07 semantic adjudication remains blocked (independent review missing).
-
-## Wave 2 (2026-12-14)
-- Add aggregate formal-evidence summary (Z3/SymPy checks; negative results kept).
-- Record fixture-only dogfood status and missing native receivers.
-- No source text, private paths, or credentials added.
+## Wave 4 (2026-12-14)
+- Public CLI validates revisions/parents/source refs; candidate/history/revoked split.
+- Synthetic multi-sense fixture (佛/眾生/菩薩/修行/善根/成佛) + negative tests.
+- Minimal read-only candidate CI with pinned action SHAs.
+- Summary regenerated from private receipts (27 suites/13 negatives).

@@ -9,38 +9,13 @@
    "path": "demo.txt",
    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
    "bytes": 120,
-   "lines": 3,
+   "lines": 10,
    "rights": "PERMITTED_CANDIDATE"
   }
  ],
  "records": [
   {
-   "id": "HY-DEMO-ADR-001",
-   "revision": 1,
-   "parent_digest": null,
-   "kind": "ADR",
-   "status": "CANDIDATE",
-   "source_refs": [
-    {
-     "source_id": "SRC-SYNTHETIC-DEMO",
-     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-     "start": 1,
-     "end": 1,
-     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
-    }
-   ],
-   "depends_on": [],
-   "data": {
-    "label": "Synthetic demo decision",
-    "description": "Demonstrates candidate record shape only.",
-    "claim_scope": "RESEARCH_CANDIDATE",
-    "independent_review": "MISSING",
-    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
-    "release": "BLOCKED"
-   }
-  },
-  {
-   "id": "HY-DEMO-MAP-001",
+   "id": "HY-SYN-MAP-佛-1",
    "revision": 1,
    "parent_digest": null,
    "kind": "MAPPING",
@@ -56,8 +31,365 @@
    ],
    "depends_on": [],
    "data": {
-    "label": "Synthetic demo concept",
-    "description": "A concept mapping fixture, not a claim.",
+    "label": "佛 / 覺者（宗教）",
+    "description": "synthetic demo sense 1 for 佛",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-SYN-MAP-佛-2",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "MAPPING",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "佛 / 候選能力中樞（工程類比）",
+    "description": "synthetic demo sense 2 for 佛",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-SYN-MAP-眾生-1",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "MAPPING",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "眾生 / 有情（宗教）",
+    "description": "synthetic demo sense 1 for 眾生",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-SYN-MAP-眾生-2",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "MAPPING",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "眾生 / 世界 actor/role（候選）",
+    "description": "synthetic demo sense 2 for 眾生",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-SYN-MAP-菩薩-1",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "MAPPING",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "菩薩 / 求道者（宗教）",
+    "description": "synthetic demo sense 1 for 菩薩",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-SYN-MAP-菩薩-2",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "MAPPING",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "菩薩 / mission-oriented agent（候選）",
+    "description": "synthetic demo sense 2 for 菩薩",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-SYN-MAP-修行-1",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "MAPPING",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "修行 / 宗教實踐",
+    "description": "synthetic demo sense 1 for 修行",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-SYN-MAP-修行-2",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "MAPPING",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "修行 / E2E learning loop（候選）",
+    "description": "synthetic demo sense 2 for 修行",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-SYN-MAP-善根-1",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "MAPPING",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "善根 / 善之根（宗教）",
+    "description": "synthetic demo sense 1 for 善根",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-SYN-MAP-善根-2",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "MAPPING",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "善根 / admitted reusable experience（候選）",
+    "description": "synthetic demo sense 2 for 善根",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-SYN-MAP-成佛-1",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "MAPPING",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "成佛 / 圓滿覺悟（宗教）",
+    "description": "synthetic demo sense 1 for 成佛",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-SYN-MAP-成佛-2",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "MAPPING",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "成佛 / scoped capability promotion（候選）",
+    "description": "synthetic demo sense 2 for 成佛",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-SYN-REV-001",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "RULE",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "revokedterm candidate",
+    "description": "will be revoked in rev2",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-SYN-REV-001",
+   "revision": 2,
+   "parent_digest": "679b2d25409f7438becd941c86194873ee3338b1b33ae161d556ee59fe77e842",
+   "kind": "RULE",
+   "status": "REVOKED_CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "revokedterm candidate",
+    "description": "revoked; history only",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-SYN-DEP-001",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "ADR",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [
+    {
+     "id": "HY-SYN-MAP-佛-1",
+     "revision": 1,
+     "digest": "95cf3f17b2c882115dbd7e5c1ce6b0d7fce87a72f8961577b109080cdb48f75a",
+     "type": "DERIVED_FROM"
+    }
+   ],
+   "data": {
+    "label": "dependent on demo",
+    "description": "depends on 佛 mapping",
     "claim_scope": "RESEARCH_CANDIDATE",
     "independent_review": "MISSING",
     "original_source_status": "NOT_APPLICABLE_CANDIDATE",
