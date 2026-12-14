@@ -1,5 +1,8 @@
 # Operations
 
-Run the CLI against a bundle; outputs are JSON.
+Commands: `validate`, `stats`, `query`, `show`, `history`, `list`.
 
-Statuses: `CANDIDATE`, `OPEN`, `REJECTED_CANDIDATE`, `REVOKED_CANDIDATE`. Release is always blocked in this projection.
+- `validate` returns exit 1 with a structured error on malformed bundles.
+- `query` serves current non-revoked non-stale rows only.
+- `show`/`history` keep revoked and stale revisions visible for audit.
+- CI runs only the public synthetic fixture with read-only permissions.

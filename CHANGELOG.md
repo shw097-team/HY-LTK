@@ -1,7 +1,11 @@
 # Changelog
 
-## Wave 4 (2026-12-14)
-- Public CLI validates revisions/parents/source refs; candidate/history/revoked split.
-- Synthetic multi-sense fixture (佛/眾生/菩薩/修行/善根/成佛) + negative tests.
-- Minimal read-only candidate CI with pinned action SHAs.
-- Summary regenerated from private receipts (27 suites/13 negatives).
+## Wave 5 (2026-12-14, v1.1.1 bounded closure)
+- Strict source digest/hex/type/status/dependency validation; cycle detection.
+- Revoked stale propagation; eligible query excludes stale rows.
+- 14 public tests (7 new negative groups).
+- Summary regenerated from private receipts; missing private sources disclosed
+  as a scope limit, not as a pass.
+
+## Wave 4
+- Validator/CLI, synthetic multi-sense fixture, pinned CI.

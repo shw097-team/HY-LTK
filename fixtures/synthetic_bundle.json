@@ -365,6 +365,38 @@
    }
   },
   {
+   "id": "HY-SYN-STALE-001",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "RULE",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [
+    {
+     "id": "HY-SYN-REV-001",
+     "revision": 2,
+     "digest": "686b8b2b556534c1500229bfc200dfdccf6281ab334d1e074b81b098138daea3",
+     "type": "DERIVED_FROM"
+    }
+   ],
+   "data": {
+    "label": "stale strongly dependent",
+    "description": "depends on revoked revision",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
    "id": "HY-SYN-DEP-001",
    "revision": 1,
    "parent_digest": null,
