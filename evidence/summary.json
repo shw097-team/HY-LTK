@@ -1,10 +1,25 @@
 {
- "generated_at": "2026-12-14T12:03:44+00:00",
- "plan_version": "1.1.1",
+ "generated_at": "2026-12-14T13:55:29+00:00",
+ "plan_version": "1.1.2",
+ "revision": 2,
  "snapshot_digest": "97aae3a3eee0475cb63a03772655dfd9d03af8612807b09f5f9053b9dfc681e4",
  "suites": 27,
  "negatives": 13,
- "semantic_ledger_sha256": "d1c90a2f244552ff4218d44f61ae2e4d5d9d70ac4ea0ac1063ae0a5bea962217",
+ "semantic_ledger_sha256": "562cc7c37ba52763e4e766069f78b1403daeda9a21d8e5600a17c3591645f0d2",
+ "semantic_scope": {
+  "segments": 17155,
+  "occurrence_template_fraction": 0.0,
+  "source_grounded_fraction": 0.9816,
+  "alternative_grounded_fraction": 0.9911,
+  "definitional_rows": 6486,
+  "reference_occurrences": 10571,
+  "dispositions": {
+   "CANDIDATE_ANALYSIS": 583,
+   "CONFLICT_WITH_ANALYSIS": 1666,
+   "NO_ENGINEERING_MAPPING_WITH_ANALYSIS": 14897,
+   "REJECT_WITH_EVIDENCE": 9
+  }
+ },
  "source_scope": {
   "frozen_manifest_entries": 127,
   "raw_verified_in_workspace": 127,
@@ -16,7 +31,7 @@
   "assemblies": 9,
   "questions": 40
  },
- "commit_predecessor": "c60f7524a1f64cd8b245ae891a8adef84ba9e1a8",
- "scope": "candidate research projection; private corpus not published; missing private sources keep full-corpus status incomplete",
+ "commit_predecessor": "fa71a3c9dfd9b97b6aef1fa1fabd798c484dfb16",
+ "scope": "candidate research projection; private corpus and ledger text not published; aggregate semantic metrics only",
  "release": "FAIL-CLOSED"
 }
