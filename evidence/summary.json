@@ -1,23 +1,33 @@
 {
- "generated_at": "2026-12-14T13:55:29+00:00",
+ "generated_at": "2026-12-14T14:58:36+00:00",
  "plan_version": "1.1.2",
- "revision": 2,
+ "revision": 3,
  "snapshot_digest": "97aae3a3eee0475cb63a03772655dfd9d03af8612807b09f5f9053b9dfc681e4",
  "suites": 27,
  "negatives": 13,
- "semantic_ledger_sha256": "562cc7c37ba52763e4e766069f78b1403daeda9a21d8e5600a17c3591645f0d2",
+ "semantic_ledger_sha256": "e0b5a09d4998ea6953c6371d3f7474f37ef5a646c714c52e86e1252907222ac2",
  "semantic_scope": {
   "segments": 17155,
   "occurrence_template_fraction": 0.0,
-  "source_grounded_fraction": 0.9816,
-  "alternative_grounded_fraction": 0.9911,
+  "source_grounded_fraction": 0.9804,
+  "alternative_grounded_fraction": 0.991,
   "definitional_rows": 6486,
   "reference_occurrences": 10571,
   "dispositions": {
    "CANDIDATE_ANALYSIS": 583,
-   "CONFLICT_WITH_ANALYSIS": 1666,
+   "CONFLICT_WITH_ANALYSIS": 1669,
    "NO_ENGINEERING_MAPPING_WITH_ANALYSIS": 14897,
-   "REJECT_WITH_EVIDENCE": 9
+   "REJECT_WITH_EVIDENCE": 6
+  },
+  "source_coverage": {
+   "rc2_entries": 127,
+   "with_atoms": 98,
+   "inventory_only": 29,
+   "reasons": {
+    "TUTORIAL_SOURCE_CITATION_INDEX_NO_HY_CONTRACT": 10,
+    "UPSTREAM_HQMCF_QFC_CONTEXT_NO_HY_CONTRACT": 15,
+    "UPSTREAM_SWOF_DESIGN_CONTEXT_DEFERRED_SCOPE": 4
+   }
   }
  },
  "source_scope": {
@@ -31,7 +41,7 @@
   "assemblies": 9,
   "questions": 40
  },
- "commit_predecessor": "fa71a3c9dfd9b97b6aef1fa1fabd798c484dfb16",
- "scope": "candidate research projection; private corpus and ledger text not published; aggregate semantic metrics only",
+ "commit_predecessor": "c787a8f7d87627aa62e4229b2fd9ab0c262f0769",
+ "scope": "candidate research projection; private corpus and ledger text not published; aggregate semantic and source-coverage metrics only",
  "release": "FAIL-CLOSED"
 }
