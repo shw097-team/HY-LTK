@@ -28,7 +28,7 @@ class Invalid(ValueError):
     pass
 
 
-HEX = re.compile(r"^[0-9a-f]{64}$")
+HEX = re.compile(r"[0-9a-f]{64}")
 STATUSES = {"CANDIDATE", "OPEN", "REJECTED_CANDIDATE", "REVOKED_CANDIDATE"}
 KINDS = {"MAPPING", "RELATION_RULE", "PATTERN", "HYPOTHESIS", "ADR",
          "REGRESSION", "ARTIFACT", "CHAPTER", "QUESTION",
@@ -41,24 +41,46 @@ def is_int(x):
     return type(x) is int
 
 
+def is_hex64(x):
+    """Strict: a real str of exactly 64 lowercase hex chars, no newline."""
+    return isinstance(x, str) and HEX.fullmatch(x) is not None
+
+
 def validate(b) -> dict:
-    if b.get("schema_version") != 1 or b.get("profile") != "HY-LTK":
+    if not isinstance(b, dict):
+        raise Invalid("root must be an object")
+    if not is_int(b.get("schema_version")) or b.get("schema_version") != 1 \
+            or b.get("profile") != "HY-LTK":
         raise Invalid("schema/profile")
     if b.get("status") != "CANDIDATE":
         raise Invalid("release status")
+    raw_sources = b.get("sources")
+    if not isinstance(raw_sources, list):
+        raise Invalid("sources container")
+    if not raw_sources:
+        raise Invalid("empty sources")
     sources = {}
-    for s in b.get("sources") or []:
+    for s in raw_sources:
+        if not isinstance(s, dict):
+            raise Invalid("source type")
         sid = s.get("id")
         if not isinstance(sid, str) or sid in sources:
             raise Invalid("source id")
         if not is_int(s.get("lines")) or s["lines"] < 1:
             raise Invalid("source lines")
-        if not HEX.match(str(s.get("sha256", ""))):
+        if not is_hex64(s.get("sha256")):
             raise Invalid("source sha256")
         sources[sid] = s
+    raw_records = b.get("records")
+    if not isinstance(raw_records, list):
+        raise Invalid("records container")
+    if not raw_records:
+        raise Invalid("empty records")
     versions = {}
     current = {}
-    for r in b.get("records") or []:
+    for r in raw_records:
+        if not isinstance(r, dict):
+            raise Invalid("record type")
         rid, rev = r.get("id"), r.get("revision")
         if not isinstance(rid, str) or not is_int(rev) or rev < 1:
             raise Invalid("record id/rev")
@@ -66,13 +88,17 @@ def validate(b) -> dict:
             raise Invalid("record status")
         if r.get("kind") not in KINDS:
             raise Invalid("record kind")
+        if not isinstance(r.get("data"), dict):
+            raise Invalid("record data")
         key = (rid, rev)
         if key in versions:
             raise Invalid("duplicate revision")
-        refs = r.get("source_refs") or []
-        if not refs:
+        refs = r.get("source_refs")
+        if not isinstance(refs, list) or not refs:
             raise Invalid("missing source_refs")
         for ref in refs:
+            if not isinstance(ref, dict):
+                raise Invalid("source ref type")
             src = sources.get(ref.get("source_id"))
             if not src:
                 raise Invalid("unknown source")
@@ -82,8 +108,18 @@ def validate(b) -> dict:
                 raise Invalid("source digest mismatch")
             if not (1 <= ref["start"] <= ref["end"] <= src["lines"]):
                 raise Invalid("span range")
-            if not HEX.match(str(ref.get("span_sha256", ""))):
+            if not is_hex64(ref.get("span_sha256")):
                 raise Invalid("span digest")
+        deps = r.get("depends_on")
+        if deps is not None and not isinstance(deps, list):
+            raise Invalid("depends_on container")
+        for dep in deps or []:
+            if not isinstance(dep, dict):
+                raise Invalid("dependency type")
+            if not isinstance(dep.get("id"), str):
+                raise Invalid("dependency id")
+            if not is_int(dep.get("revision")) or dep["revision"] < 1:
+                raise Invalid("dependency revision")
         versions[key] = r
         if rid not in current or rev > current[rid]["revision"]:
             current[rid] = r
@@ -93,14 +129,14 @@ def validate(b) -> dict:
                 raise Invalid("first parent")
         else:
             prev = versions.get((rid, rev - 1))
-            if not prev or not HEX.match(str(r.get("parent_digest") or "")) \
+            if not prev or not is_hex64(r.get("parent_digest")) \
                     or digest(prev) != r.get("parent_digest"):
                 raise Invalid("broken history")
     for r in versions.values():
         for dep in r.get("depends_on") or []:
             if dep.get("type") not in DEPS:
                 raise Invalid("dependency type")
-            if not HEX.match(str(dep.get("digest", ""))):
+            if not is_hex64(dep.get("digest")):
                 raise Invalid("dependency digest")
             tgt = versions.get((dep.get("id"), dep.get("revision")))
             if not tgt or digest(tgt) != dep.get("digest"):
@@ -123,13 +159,24 @@ def validate(b) -> dict:
 
     for node in graph:
         dfs(node)
+    # Fixpoint: a record is stale if any dependency is missing, pinned to an
+    # older revision, revoked/rejected, or itself stale (typed transitive
+    # invalidation).  One pass would leave grandchildren silently current.
     stale = set()
-    for rid, r in current.items():
-        for dep in r.get("depends_on") or []:
-            t = current.get(dep.get("id"))
-            if not t or t.get("revision") != dep.get("revision") \
-                    or t.get("status") in {"REVOKED_CANDIDATE", "REJECTED_CANDIDATE"}:
-                stale.add(rid)
+    changed = True
+    while changed:
+        changed = False
+        for rid, r in current.items():
+            if rid in stale:
+                continue
+            for dep in r.get("depends_on") or []:
+                t = current.get(dep.get("id"))
+                if (not t or t.get("revision") != dep.get("revision")
+                        or t.get("status") in {"REVOKED_CANDIDATE", "REJECTED_CANDIDATE"}
+                        or dep.get("id") in stale):
+                    stale.add(rid)
+                    changed = True
+                    break
     return {"sources": sources, "current": current, "versions": versions,
             "stale": stale}
 
@@ -144,6 +191,11 @@ def main(argv=None) -> int:
     ap.add_argument("cmd", choices=["stats", "query", "show", "list", "history", "validate"])
     ap.add_argument("arg", nargs="?")
     a = ap.parse_args(argv)
+    needs_arg = {"query", "show", "list", "history"}
+    if a.cmd in needs_arg and a.arg is None:
+        print(json.dumps({"error": "missing argument", "command": a.cmd,
+                          "status": "INVALID"}, ensure_ascii=False))
+        return 2
     try:
         b = load(a.bundle)
         v = validate(b)
