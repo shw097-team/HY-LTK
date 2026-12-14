@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-14T11:34:17+00:00",
+ "generated_at": "2026-12-14T11:44:06+00:00",
  "plan_version": "1.1.1",
  "snapshot_digest": "97aae3a3eee0475cb63a03772655dfd9d03af8612807b09f5f9053b9dfc681e4",
  "suites": 27,
  "negatives": 13,
- "semantic_ledger_sha256": "d637fa926950d1211d501c9aebdf03a2701546d31d5b03b696972506c6336c1e",
+ "semantic_ledger_sha256": "8350d3ce0c7563c44d03f7870c67a5b10574b9ce6a820a482146b2c54638f2d4",
  "source_scope": {
   "frozen_manifest_entries": 127,
   "raw_verified_in_workspace": 19,
@@ -16,7 +16,7 @@
   "assemblies": 9,
   "questions": 40
  },
- "commit_predecessor": "b54bb6d154b0fdf5b6cd6e9ad99f3c8eed951697",
+ "commit_predecessor": "54b7914476954332b17142a04cd6708c0f0c094b",
  "scope": "candidate research projection; private corpus not published; missing private sources keep full-corpus status incomplete",
  "release": "FAIL-CLOSED"
 }
