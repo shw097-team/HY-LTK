@@ -13,8 +13,12 @@
  "canon": {
   "volumes": 80,
   "sections": 39,
-  "assemblies": 9
+  "assemblies": 9,
+  "questions_extracted": 40,
+  "term_occurrences": 55407,
+  "texts_published": false
  },
  "rights": "aggregate counts only; no source text published",
- "release": "FAIL-CLOSED"
+ "release": "FAIL-CLOSED",
+ "wave": 3
 }
