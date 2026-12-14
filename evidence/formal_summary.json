@@ -1,0 +1,50 @@
+{
+ "generated_at": "2026-12-14T06:48:10+00:00",
+ "tools": {
+  "z3": "4.13.4",
+  "sympy": "1.13.3",
+  "python": "3.11.9",
+  "venv": "private/tools/venv"
+ },
+ "theorems": [
+  {
+   "id": "T1",
+   "statement": "snapshot derivation graph is acyclic",
+   "ok": true
+  },
+  {
+   "id": "T2",
+   "statement": "QF01..QF08 distinct and totally ordered",
+   "ok": true
+  },
+  {
+   "id": "T3",
+   "statement": "QF08 adjoint composition is not the identity channel",
+   "ok": true
+  },
+  {
+   "id": "T4",
+   "statement": "amplitude damping is CP (Kraus-sum Choi) and TP (Tr_out J = I)",
+   "ok": true
+  }
+ ],
+ "negative_results": [
+  {
+   "id": "N1",
+   "claim": "QF08 adjoint equals inverse",
+   "rejected": true
+  },
+  {
+   "id": "N2",
+   "claim": "amplitude damping Choi is rank-1 pure",
+   "rejected": true
+  }
+ ],
+ "not_quantizable": "Q/IR4 withheld: no legal CP/TP/TNI guard",
+ "dogfood": {
+  "mode": "FIXTURE_ONLY",
+  "qualification": "HOLD",
+  "native_receivers": "MISSING"
+ },
+ "release": "FAIL-CLOSED"
+}
