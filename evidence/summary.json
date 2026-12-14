@@ -1,0 +1,20 @@
+{
+ "generated_at": "2026-12-14T06:35:02+00:00",
+ "private_candidate": {
+  "records": 661,
+  "revisions": 708,
+  "stale": 10,
+  "digest_prefix": "97aae3a3eee0475c"
+ },
+ "tests": {
+  "suites": 26,
+  "negative_cases": 11
+ },
+ "canon": {
+  "volumes": 80,
+  "sections": 39,
+  "assemblies": 9
+ },
+ "rights": "aggregate counts only; no source text published",
+ "release": "FAIL-CLOSED"
+}

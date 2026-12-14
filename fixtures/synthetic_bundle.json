@@ -1,0 +1,68 @@
+{
+ "schema_version": 1,
+ "profile": "HY-LTK",
+ "status": "CANDIDATE",
+ "sources": [
+  {
+   "id": "SRC-SYNTHETIC-DEMO",
+   "kind": "SUPPORT",
+   "path": "demo.txt",
+   "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "bytes": 120,
+   "lines": 3,
+   "rights": "PERMITTED_CANDIDATE"
+  }
+ ],
+ "records": [
+  {
+   "id": "HY-DEMO-ADR-001",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "ADR",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "Synthetic demo decision",
+    "description": "Demonstrates candidate record shape only.",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  },
+  {
+   "id": "HY-DEMO-MAP-001",
+   "revision": 1,
+   "parent_digest": null,
+   "kind": "MAPPING",
+   "status": "CANDIDATE",
+   "source_refs": [
+    {
+     "source_id": "SRC-SYNTHETIC-DEMO",
+     "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+     "start": 1,
+     "end": 1,
+     "span_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+   ],
+   "depends_on": [],
+   "data": {
+    "label": "Synthetic demo concept",
+    "description": "A concept mapping fixture, not a claim.",
+    "claim_scope": "RESEARCH_CANDIDATE",
+    "independent_review": "MISSING",
+    "original_source_status": "NOT_APPLICABLE_CANDIDATE",
+    "release": "BLOCKED"
+   }
+  }
+ ]
+}
